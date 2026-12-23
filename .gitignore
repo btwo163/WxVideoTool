@@ -1,0 +1,25 @@
+# Compiled binaries & archives
+*.exe
+*.zip
+*.dll
+*.res
+
+# Runtime / capture artifacts
+*.jsonl
+*.log
+*.bak
+*.enc.tmp
+captured_*
+sniffer_debug*
+
+# Private keys & generated local certs (never commit!)
+*.pem
+*.key
+*.cer
+*.crt
+
+# Editor & OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
